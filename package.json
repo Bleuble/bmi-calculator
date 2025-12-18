@@ -1,0 +1,22 @@
+{
+  "name": "bmi-calculator",
+  "version": "1.0.0",
+  "description": "my project for assignment 1",
+  "keywords": [],
+  "repository": {
+    "type": "git",
+    "url": "bmi-calculator"
+  },
+  "license": "ISC",
+  "author": "Dana Bekbosyn",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {}
+}
